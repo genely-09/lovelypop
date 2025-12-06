@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lovelypop - Inicio | "Tu brillo tu estilo"</title>
+    <!-- Carga de Tailwind CSS para el estilo base -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Enlace a nuestro archivo de estilos personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <script>
+        // Configuración de colores de Tailwind para consistencia
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'lovelypop-pink': '#FFB6C1', // Rosa claro/delicado
+                        'lovelypop-light': '#FFF0F5', // Blanco rosado
+                        'lovelypop-dark': '#C71585', // Rosa oscuro para acentos
+                        'lovelypop-pastel': '#FCDEDC', // Rosa pastel
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-lovelypop-light font-sans text-gray-800 min-h-screen flex flex-col">
+
+    <!-- CABECERA Y NAVEGACIÓN (HEADER) -->
+    <header class="sticky top-0 bg-white shadow-pink z-10">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold text-lovelypop-dark hover:text-lovelypop-pink transition duration-300">
+                Lovelypop
+            </a>
+            <nav>
+                <ul class="flex space-x-6 md:space-x-8">
+                    <li><a href="index.html" class="nav-link active text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Inicio</a></li>
+                    <li><a href="sobre.html" class="nav-link text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Sobre</a></li>
+                    <li><a href="tienda.html" class="nav-link text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Tienda</a></li>
+                    <li><a href="filtros.html" class="nav-link text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Precios / Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: INICIO -->
+    <main class="flex-grow container mx-auto px-4 py-8">
+        
+        <section class="page-content">
+            <div class="bg-lovelypop-pink rounded-xl shadow-lg p-6 md:p-12 text-center text-white mb-12 fondo">
+                <!-- Banner Principal -->
+                <div class="w-full h-48 md:h-80 bg-cover bg-center rounded-lg mb-6" style="background-image: url('banner.png');">
+                    <!-- Placeholder para imagen de banner -->
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4">
+                    Tu brillo, tu estilo
+                </h1>
+                <p class="text-xl md:text-2xl opacity-90 mb-8 max-w-2xl mx-auto">
+                    Lovelypop te invita a descubrir el autocuidado como una experiencia emocionante y accesible. Productos frescos, divertidos y perfectos para realzar tu belleza natural.
+                </p>
+                <!-- Botón: “Conoce la tienda” → enlaza a sobre.html -->
+                <a href="sobre.html" class="bg-white text-lovelypop-dark font-bold py-3 px-8 rounded-full shadow-md hover:bg-lovelypop-light transition duration-300 text-lg uppercase tracking-wider">
+                    Conoce la Campaña
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-center mt-10">
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <span class="text-4xl text-lovelypop-dark">💖</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Fresco y Natural</h3>
+                    <p class="text-gray-600">Productos diseñados para un look juvenil, ligero y lleno de vida.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <span class="text-4xl text-lovelypop-dark">💸</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Súper Accesible</h3>
+                    <p class="text-gray-600">Precios amigables para que el autocuidado sea un gusto diario, no un lujo.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <span class="text-4xl text-lovelypop-dark">🎉</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">Diversión Garantizada</h3>
+                    <p class="text-gray-600">Maquillarse y perfumarse debe ser una actividad alegre y creativa.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="bg-lovelypop-dark text-white mt-12 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-4">Lovelypop | Tu brillo, tu estilo &copy; 2024</p>
+            <p class="mb-4">Haciendo que el autocuidado sea divertido y accesible para todas las jóvenes.</p>
+            
+            <!-- Redes Sociales Ficticias -->
+            <div class="flex justify-center space-x-6 text-2xl">
+                <a href="#" class="hover:text-lovelypop-pink transition duration-200" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                <a href="#" class="hover:text-lovelypop-pink transition duration-200" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="#" class="hover:text-lovelypop-pink transition duration-200" aria-label="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-2-2h-7.5v12h1.5a1 1 0 0 0 1-1V12a1 1 0 0 1 1-1h2a2 2 0 0 1 2 2v3a1 1 0 0 0 1 1h2.5V8z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Script simple para marcar el link activo -->
+    <script>
+        document.getElementById('nav-index').classList.add('active');
+    </script>
+</body>
+</html>

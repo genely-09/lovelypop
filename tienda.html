@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lovelypop - Productos | Tu brillo tu estilo</title>
+    <!-- Carga de Tailwind CSS para el estilo base -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Enlace a nuestro archivo de estilos personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <script>
+        // Configuración de colores de Tailwind para consistencia
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'lovelypop-pink': '#FFB6C1', // Rosa claro/delicado
+                        'lovelypop-light': '#FFF0F5', // Blanco rosado
+                        'lovelypop-dark': '#C71585', // Rosa oscuro para acentos
+                        'lovelypop-pastel': '#FCDEDC', // Rosa pastel
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-lovelypop-light font-sans text-gray-800 min-h-screen flex flex-col">
+
+    <!-- CABECERA Y NAVEGACIÓN (HEADER) -->
+    <header class="sticky top-0 bg-white shadow-pink z-10">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold text-lovelypop-dark hover:text-lovelypop-pink transition duration-300">
+                Lovelypop
+            </a>
+            <nav>
+                <ul class="flex space-x-6 md:space-x-8">
+                    <li><a id="nav-index" href="index.html" class="nav-link text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Inicio</a></li>
+                    <li><a id="nav-sobre" href="sobre.html" class="nav-link text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Sobre</a></li>
+                    <li><a id="nav-tienda" href="tienda.html" class="nav-link active text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Tienda</a></li>
+                    <li><a id="nav-filtros" href="filtros.html" class="nav-link text-gray-700 hover:text-lovelypop-dark font-semibold transition duration-200 border-b-2 border-transparent hover:border-lovelypop-pink pb-1">Precios / Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: TIENDA -->
+    <main class="flex-grow container mx-auto px-4 py-8">
+        
+        <section class="page-content">
+            <h2 class="text-4xl font-bold text-lovelypop-dark text-center mb-10">Nuestros Productos Estrella</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Tarjeta 1: Lip Gloss -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/ffddff/555555?text=LovelyGloss" alt="Lip Gloss" class="w-full h-48 object-cover">
+                    <div class="p-6 text-center">
+                        <span class="text-4xl block mb-3">💋</span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">LovelyGloss Brillo</h3>
+                        <p class="text-lovelypop-dark font-semibold text-xl mb-4">$5.99</p>
+                        <p class="text-gray-600 mb-4">Brillo sutil, hidratación máxima y cero sensación pegajosa. ¡Ideal para tu look fresco!</p>
+                        <button class="bg-lovelypop-pink text-white font-bold py-2 px-6 rounded-full hover:bg-lovelypop-dark transition duration-300">Añadir al Carrito</button>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Rubor -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/ffb4b4/555555?text=LovelyBlush" alt="Rubor Melocotón" class="w-full h-48 object-cover">
+                    <div class="p-6 text-center">
+                        <span class="text-4xl block mb-3">🍑</span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">LovelyBlush Melocotón</h3>
+                        <p class="text-lovelypop-dark font-semibold text-xl mb-4">$8.50</p>
+                        <p class="text-gray-600 mb-4">El toque perfecto de color para unas mejillas vibrantes y juveniles.</p>
+                        <button class="bg-lovelypop-pink text-white font-bold py-2 px-6 rounded-full hover:bg-lovelypop-dark transition duration-300">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta 3: Perfume -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/c19dff/555555?text=LovelyScent" alt="Perfume Floral" class="w-full h-48 object-cover">
+                    <div class="p-6 text-center">
+                        <span class="text-4xl block mb-3">🌸</span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">LovelyScent Floral</h3>
+                        <p class="text-lovelypop-dark font-semibold text-xl mb-4">$12.00</p>
+                        <p class="text-gray-600 mb-4">Un aroma ligero y dulce que te acompaña todo el día con alegría.</p>
+                        <button class="bg-lovelypop-pink text-white font-bold py-2 px-6 rounded-full hover:bg-lovelypop-dark transition duration-300">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12 p-8 bg-lovelypop-pastel rounded-xl shadow-md">
+                <h3 class="text-3xl font-bold text-lovelypop-dark mb-4">¡Únete a la Comunidad Lovelypop!</h3>
+                <p class="text-gray-700 mb-6">Sé la primera en conocer los nuevos lanzamientos y ofertas exclusivas.</p>
+                <!-- Botón: “Quiero unirme” → enlaza a filtros.html -->
+                <a href="filtros.html" class="bg-lovelypop-dark text-white font-bold py-3 px-10 rounded-full shadow-lg hover:bg-lovelypop-pink transition duration-300 text-lg uppercase tracking-wider">
+                    Quiero Unirme
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="bg-lovelypop-dark text-white mt-12 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-4">Lovelypop | Tu brillo, tu estilo &copy; 2024</p>
+            <p class="mb-4">Haciendo que el autocuidado sea divertido y accesible para todas las jóvenes.</p>
+            
+            <!-- Redes Sociales Ficticias -->
+            <div class="flex justify-center space-x-6 text-2xl">
+                <a href="#" class="hover:text-lovelypop-pink transition duration-200" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                <a href="#" class="hover:text-lovelypop-pink transition duration-200" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="#" class="hover:text-lovelypop-pink transition duration-200" aria-label="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-2-2h-7.5v12h1.5a1 1 0 0 0 1-1V12a1 1 0 0 1 1-1h2a2 2 0 0 1 2 2v3a1 1 0 0 0 1 1h2.5V8z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script simple para marcar el link activo -->
+    <script>
+        document.getElementById('nav-tienda').classList.add('active');
+    </script>
+</body>
+</html>
